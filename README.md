@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-09-23 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Easy | 2026-09-23 |
 | [Above Average](./practice/sql/above-average) | SQL | Easy | 2026-09-23 |
-| [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Medium | 2026-09-23 |
+| [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-09-23 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-09-23 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-09-23 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-09-23 |
