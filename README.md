@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-09-26 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Medium | 2026-09-26 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Medium | 2026-09-26 |
-| [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Hard | 2026-09-26 |
+| [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-09-26 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-09-26 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-09-26 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-09-26 |
