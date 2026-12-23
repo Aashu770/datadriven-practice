@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-09-24 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-09-24 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-09-23 |
-| [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-23 |
+| [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-09-23 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-09-23 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-09-23 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-09-23 |
