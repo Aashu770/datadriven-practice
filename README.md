@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-09-26 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-09-26 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-09-26 |
-| [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-09-24 |
+| [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-09-24 |
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-09-24 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-09-24 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-09-24 |
