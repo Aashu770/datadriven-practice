@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-24 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-09-24 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-09-24 |
-| [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-09-24 |
+| [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-09-24 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-09-24 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-09-24 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-09-24 |
