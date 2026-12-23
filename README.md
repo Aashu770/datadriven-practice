@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-09-23 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-23 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-09-23 |
-| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-09-23 |
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-09-23 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-09-23 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-09-23 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-09-23 |
