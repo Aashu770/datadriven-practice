@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-09-24 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-24 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-09-24 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-09-24 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-09-24 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-09-24 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-24 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-24 |
