@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-09-24 |
 | [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-09-24 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-24 |
-| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-09-24 |
+| [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-09-24 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-24 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-09-24 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-09-24 |
