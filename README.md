@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-24 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-09-24 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-24 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-09-24 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-09-24 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-09-24 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-09-24 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-24 |
