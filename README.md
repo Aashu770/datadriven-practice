@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-23 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-09-23 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-09-23 |
-| [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-09-23 |
+| [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-09-23 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-09-23 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-09-23 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-23 |
