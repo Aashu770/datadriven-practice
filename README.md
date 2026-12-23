@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-09-26 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-09-26 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-09-26 |
-| [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-09-26 |
+| [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-09-26 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-09-26 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-09-24 |
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-09-24 |
