@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-09-24 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-09-24 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-09-24 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-09-23 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-09-23 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-23 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-09-23 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-09-23 |
