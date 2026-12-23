@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-09-26 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-09-26 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-09-26 |
-| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-09-26 |
+| [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-09-26 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-09-26 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-09-26 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-09-24 |
