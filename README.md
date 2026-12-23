@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-24 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-09-24 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-09-24 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-09-24 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-09-24 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-24 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-24 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-09-24 |
