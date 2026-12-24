@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_eagle_4489), committ
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-09-24 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-09-24 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-09-24 |
-| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-09-24 |
+| [Good Data, Bad Data](./practice/sql/good-data-bad-data) | SQL | Easy | 2026-09-24 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-24 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-09-24 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-09-24 |
